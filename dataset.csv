@@ -1,0 +1,7 @@
+user_id,login_time_hour,failed_logins,data_transfer_MB,access_restricted_file,privilege_escalation,last_executed_command,new_location,email_burst,malicious_email_link
+user001,10,1,100,False,False,,False,2,False
+user002,2,8,600,True,False,powershell -enc,True,12,True
+user003,14,0,50,False,True,,False,0,False
+user004,21,1,300,False,False,,False,5,False
+user005,8,0,70,False,False,,False,1,False
+user006,3,10,800,True,True,curl http://malicious.com,True,15,True
