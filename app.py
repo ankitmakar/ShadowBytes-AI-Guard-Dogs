@@ -69,14 +69,14 @@ def upload():
 def manual_input():
     form_data = {
         'user_id': request.form.get('user_id'),
-        'login_time_hour': int(request.form.get('login_time_hour')),
-        'failed_logins': int(request.form.get('failed_logins')),
-        'data_transfer_MB': float(request.form.get('data_transfer_MB')),
+        'login_time_hour': int(request.form.get('login_time_hour') or 0),
+        'failed_logins': int(request.form.get('failed_logins') or 0),
+        'data_transfer_MB': float(request.form.get('data_transfer_MB') or 0.0),
         'access_restricted_file': 'access_restricted_file' in request.form,
         'privilege_escalation': 'privilege_escalation' in request.form,
         'last_executed_command': request.form.get('last_executed_command', ''),
         'new_location': 'new_location' in request.form,
-        'email_burst': int(request.form.get('email_burst', 0)),
+        'email_burst': int(request.form.get('email_burst') or 0),
         'malicious_email_link': 'malicious_email_link' in request.form
     }
 

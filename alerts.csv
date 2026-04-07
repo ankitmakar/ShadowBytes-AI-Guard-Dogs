@@ -10,3 +10,19 @@
 2025-10-21 20:21:22.818749,user003,Privilege escalation detected.,0.1072
 2025-10-21 20:21:22.818823,user004,Login during unusual hours.,0.0453
 2025-10-21 20:21:22.818949,user006,Anomalous behavior detected by model.; Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Privilege escalation detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,-0.012
+2025-10-22 18:13:38.246806,user002,Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,0.036
+2025-10-22 18:13:38.246858,user003,Privilege escalation detected.,0.1072
+2025-10-22 18:13:38.246898,user004,Login during unusual hours.,0.0453
+2025-10-22 18:13:38.246967,user006,Anomalous behavior detected by model.; Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Privilege escalation detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,-0.012
+2025-10-23 13:41:06.778286,user002,Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,0.036
+2025-10-23 13:41:06.778375,user003,Privilege escalation detected.,0.1072
+2025-10-23 13:41:06.778437,user004,Login during unusual hours.,0.0453
+2025-10-23 13:41:06.778541,user006,Anomalous behavior detected by model.; Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Privilege escalation detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,-0.012
+2026-04-07 22:46:25.580632,user002,Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,0.036
+2026-04-07 22:46:25.580678,user003,Privilege escalation detected.,0.1072
+2026-04-07 22:46:25.580713,user004,Login during unusual hours.,0.0453
+2026-04-07 22:46:25.580775,user006,Anomalous behavior detected by model.; Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Privilege escalation detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,-0.012
+2026-04-07 22:54:08.854670,user002,Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,0.036
+2026-04-07 22:54:08.854726,user003,Privilege escalation detected.,0.1072
+2026-04-07 22:54:08.854782,user004,Login during unusual hours.,0.0453
+2026-04-07 22:54:08.854860,user006,Anomalous behavior detected by model.; Multiple failed login attempts detected.; Login during unusual hours.; Large data transfer activity.; Access to restricted file detected.; Privilege escalation detected.; Suspicious command execution detected.; Login from new or unrecognized location.; Abnormal email activity with malicious link.,-0.012
